@@ -1,0 +1,4 @@
+Classify the support ticket. Return its category and priority.
+Categories: Billing, Technical, Account.
+Priorities: Low, Medium, High.
+Ticket: {ticket}

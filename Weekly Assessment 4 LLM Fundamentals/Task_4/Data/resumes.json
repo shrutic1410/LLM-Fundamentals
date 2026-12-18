@@ -1,0 +1,77 @@
+[
+  {
+    "id": "R001",
+    "paragraph": "Aarav Mehta is a Python developer with 4 years of experience building REST APIs, automating data workflows, and working with Django, Flask, PostgreSQL, and Docker.",
+    "expected": {
+      "name": "Aarav Mehta",
+      "skills": [
+        "Python",
+        "REST APIs",
+        "Django",
+        "Flask",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "years_experience": 4
+    }
+  },
+  {
+    "id": "R002",
+    "paragraph": "Maya Iyer is a frontend engineer with 3 years of experience creating responsive web applications using JavaScript, TypeScript, React, HTML, and CSS.",
+    "expected": {
+      "name": "Maya Iyer",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "years_experience": 3
+    }
+  },
+  {
+    "id": "R003",
+    "paragraph": "Daniel Kim has 6 years of experience in data analytics, using SQL, Python, Tableau, Power BI, and statistical analysis to support business decisions.",
+    "expected": {
+      "name": "Daniel Kim",
+      "skills": [
+        "SQL",
+        "Python",
+        "Tableau",
+        "Power BI",
+        "Statistical analysis"
+      ],
+      "years_experience": 6
+    }
+  },
+  {
+    "id": "R004",
+    "paragraph": "Priya Shah is a cloud and DevOps specialist with 5 years of experience using AWS, Kubernetes, Terraform, Jenkins, and CI/CD pipelines.",
+    "expected": {
+      "name": "Priya Shah",
+      "skills": [
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "Jenkins",
+        "CI/CD"
+      ],
+      "years_experience": 5
+    }
+  },
+  {
+    "id": "R005",
+    "paragraph": "Noah Williams has 2 years of experience in software quality assurance, including manual testing, Selenium, test planning, and bug tracking.",
+    "expected": {
+      "name": "Noah Williams",
+      "skills": [
+        "Manual testing",
+        "Selenium",
+        "Test planning",
+        "Bug tracking"
+      ],
+      "years_experience": 2
+    }
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "T001",
+    "text": "My invoice shows two charges for the same monthly subscription. Please reverse the duplicate payment.",
+    "category": "Billing",
+    "priority": "High"
+  },
+  {
+    "id": "T002",
+    "text": "I was charged a late fee even though my payment was submitted before the due date.",
+    "category": "Billing",
+    "priority": "High"
+  },
+  {
+    "id": "T003",
+    "text": "Can you send me a copy of last month's receipt for my records?",
+    "category": "Billing",
+    "priority": "Low"
+  },
+  {
+    "id": "T004",
+    "text": "Please explain why the renewal price is higher than the price shown when I signed up.",
+    "category": "Billing",
+    "priority": "Medium"
+  },
+  {
+    "id": "T005",
+    "text": "I need to update the card used for my next subscription payment.",
+    "category": "Billing",
+    "priority": "Low"
+  },
+  {
+    "id": "T006",
+    "text": "The mobile app crashes every time I try to upload a document, and I cannot finish my work.",
+    "category": "Technical",
+    "priority": "High"
+  },
+  {
+    "id": "T007",
+    "text": "The website returns a 500 error when I open the reports page.",
+    "category": "Technical",
+    "priority": "Medium"
+  },
+  {
+    "id": "T008",
+    "text": "How do I enable dark mode in the desktop application?",
+    "category": "Technical",
+    "priority": "Low"
+  },
+  {
+    "id": "T009",
+    "text": "The latest update caused all my saved settings to disappear.",
+    "category": "Technical",
+    "priority": "High"
+  },
+  {
+    "id": "T010",
+    "text": "The export button is greyed out for one of my projects.",
+    "category": "Technical",
+    "priority": "Medium"
+  },
+  {
+    "id": "T011",
+    "text": "I cannot sign in because the password reset email never arrives, and my team is blocked.",
+    "category": "Account",
+    "priority": "High"
+  },
+  {
+    "id": "T012",
+    "text": "Please change the email address associated with my profile.",
+    "category": "Account",
+    "priority": "Low"
+  },
+  {
+    "id": "T013",
+    "text": "I want to deactivate an account belonging to a former employee.",
+    "category": "Account",
+    "priority": "Medium"
+  },
+  {
+    "id": "T014",
+    "text": "Someone changed my account recovery details without my permission. I suspect unauthorized access.",
+    "category": "Account",
+    "priority": "High"
+  },
+  {
+    "id": "T015",
+    "text": "How can I add a second administrator to our organization account?",
+    "category": "Account",
+    "priority": "Low"
+  }
+]

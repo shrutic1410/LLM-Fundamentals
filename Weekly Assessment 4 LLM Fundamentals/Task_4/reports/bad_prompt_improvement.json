@@ -1,0 +1,20 @@
+{
+  "examples": [
+    {
+      "bad_prompt": "Classify this.",
+      "problem": "Missing label set, decision rules, or output schema.",
+      "improved_prompt": "prompts/v3_few_shot.txt"
+    },
+    {
+      "bad_prompt": "Tell me what to do with this customer.",
+      "problem": "Missing label set, decision rules, or output schema.",
+      "improved_prompt": "prompts/v3_few_shot.txt"
+    },
+    {
+      "bad_prompt": "Return a category but use any labels you like.",
+      "problem": "Missing label set, decision rules, or output schema.",
+      "improved_prompt": "prompts/v3_few_shot.txt"
+    }
+  ],
+  "improved_prompt": "You are a precise customer-support triage specialist.\nClassify each ticket using only these labels: category = Billing | Technical | Account; priority = Low | Medium | High.\nUse High for security incidents, inability to access a service needed for work, severe outages, or urgent financial harm. Use Medium for limited-impact faults or non-urgent changes. Use Low for routine questions and administration.\nExamples:\nInput: “I was billed twice for the same order.” Output: {\"category\":\"Billing\",\"priority\":\"High\"}\nInput: “Where can I change the theme?” Output: {\"category\":\"Technical\",\"priority\":\"Low\"}\nInput: “Someone accessed my profile without permission.” Output: {\"category\":\"Account\",\"priority\":\"High\"}\nReturn exactly one valid JSON object with keys id, category, priority, rationale. No Markdown or extra text.\nTicket: {ticket}\n"
+}

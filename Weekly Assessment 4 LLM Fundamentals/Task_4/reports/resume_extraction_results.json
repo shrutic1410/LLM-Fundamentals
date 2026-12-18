@@ -1,0 +1,77 @@
+[
+  {
+    "id": "R001",
+    "extracted": {
+      "name": "Aarav Mehta",
+      "skills": [
+        "Python",
+        "REST APIs",
+        "Django",
+        "Flask",
+        "PostgreSQL",
+        "Docker"
+      ],
+      "years_experience": 4
+    },
+    "matches_expected": true
+  },
+  {
+    "id": "R002",
+    "extracted": {
+      "name": "Maya Iyer",
+      "skills": [
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "years_experience": 3
+    },
+    "matches_expected": true
+  },
+  {
+    "id": "R003",
+    "extracted": {
+      "name": "Daniel Kim",
+      "skills": [
+        "SQL",
+        "Python",
+        "Tableau",
+        "Power BI",
+        "Statistical analysis"
+      ],
+      "years_experience": 6
+    },
+    "matches_expected": true
+  },
+  {
+    "id": "R004",
+    "extracted": {
+      "name": "Priya Shah",
+      "skills": [
+        "AWS",
+        "Kubernetes",
+        "Terraform",
+        "Jenkins",
+        "CI/CD"
+      ],
+      "years_experience": 5
+    },
+    "matches_expected": true
+  },
+  {
+    "id": "R005",
+    "extracted": {
+      "name": "Noah Williams",
+      "skills": [
+        "Manual testing",
+        "Selenium",
+        "Test planning",
+        "Bug tracking"
+      ],
+      "years_experience": 2
+    },
+    "matches_expected": true
+  }
+]

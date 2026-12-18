@@ -1,0 +1,383 @@
+{
+  "v1": {
+    "correct": 9,
+    "total": 15,
+    "accuracy": 60.0,
+    "rows": [
+      {
+        "id": "T001",
+        "expected_category": "Billing",
+        "expected_priority": "High",
+        "predicted_category": "Billing",
+        "predicted_priority": "High",
+        "correct": true
+      },
+      {
+        "id": "T002",
+        "expected_category": "Billing",
+        "expected_priority": "High",
+        "predicted_category": "Billing",
+        "predicted_priority": "Medium",
+        "correct": false
+      },
+      {
+        "id": "T003",
+        "expected_category": "Billing",
+        "expected_priority": "Low",
+        "predicted_category": "Billing",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T004",
+        "expected_category": "Billing",
+        "expected_priority": "Medium",
+        "predicted_category": "Technical",
+        "predicted_priority": "Medium",
+        "correct": false
+      },
+      {
+        "id": "T005",
+        "expected_category": "Billing",
+        "expected_priority": "Low",
+        "predicted_category": "Billing",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T006",
+        "expected_category": "Technical",
+        "expected_priority": "High",
+        "predicted_category": "Technical",
+        "predicted_priority": "Medium",
+        "correct": false
+      },
+      {
+        "id": "T007",
+        "expected_category": "Technical",
+        "expected_priority": "Medium",
+        "predicted_category": "Billing",
+        "predicted_priority": "Medium",
+        "correct": false
+      },
+      {
+        "id": "T008",
+        "expected_category": "Technical",
+        "expected_priority": "Low",
+        "predicted_category": "Technical",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T009",
+        "expected_category": "Technical",
+        "expected_priority": "High",
+        "predicted_category": "Technical",
+        "predicted_priority": "Medium",
+        "correct": false
+      },
+      {
+        "id": "T010",
+        "expected_category": "Technical",
+        "expected_priority": "Medium",
+        "predicted_category": "Technical",
+        "predicted_priority": "Medium",
+        "correct": true
+      },
+      {
+        "id": "T011",
+        "expected_category": "Account",
+        "expected_priority": "High",
+        "predicted_category": "Account",
+        "predicted_priority": "Medium",
+        "correct": false
+      },
+      {
+        "id": "T012",
+        "expected_category": "Account",
+        "expected_priority": "Low",
+        "predicted_category": "Account",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T013",
+        "expected_category": "Account",
+        "expected_priority": "Medium",
+        "predicted_category": "Account",
+        "predicted_priority": "Medium",
+        "correct": true
+      },
+      {
+        "id": "T014",
+        "expected_category": "Account",
+        "expected_priority": "High",
+        "predicted_category": "Account",
+        "predicted_priority": "High",
+        "correct": true
+      },
+      {
+        "id": "T015",
+        "expected_category": "Account",
+        "expected_priority": "Low",
+        "predicted_category": "Account",
+        "predicted_priority": "Low",
+        "correct": true
+      }
+    ]
+  },
+  "v2": {
+    "correct": 12,
+    "total": 15,
+    "accuracy": 80.0,
+    "rows": [
+      {
+        "id": "T001",
+        "expected_category": "Billing",
+        "expected_priority": "High",
+        "predicted_category": "Billing",
+        "predicted_priority": "High",
+        "correct": true
+      },
+      {
+        "id": "T002",
+        "expected_category": "Billing",
+        "expected_priority": "High",
+        "predicted_category": "Billing",
+        "predicted_priority": "Medium",
+        "correct": false
+      },
+      {
+        "id": "T003",
+        "expected_category": "Billing",
+        "expected_priority": "Low",
+        "predicted_category": "Billing",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T004",
+        "expected_category": "Billing",
+        "expected_priority": "Medium",
+        "predicted_category": "Billing",
+        "predicted_priority": "Medium",
+        "correct": true
+      },
+      {
+        "id": "T005",
+        "expected_category": "Billing",
+        "expected_priority": "Low",
+        "predicted_category": "Billing",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T006",
+        "expected_category": "Technical",
+        "expected_priority": "High",
+        "predicted_category": "Technical",
+        "predicted_priority": "Medium",
+        "correct": false
+      },
+      {
+        "id": "T007",
+        "expected_category": "Technical",
+        "expected_priority": "Medium",
+        "predicted_category": "Technical",
+        "predicted_priority": "Medium",
+        "correct": true
+      },
+      {
+        "id": "T008",
+        "expected_category": "Technical",
+        "expected_priority": "Low",
+        "predicted_category": "Technical",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T009",
+        "expected_category": "Technical",
+        "expected_priority": "High",
+        "predicted_category": "Technical",
+        "predicted_priority": "High",
+        "correct": true
+      },
+      {
+        "id": "T010",
+        "expected_category": "Technical",
+        "expected_priority": "Medium",
+        "predicted_category": "Technical",
+        "predicted_priority": "Medium",
+        "correct": true
+      },
+      {
+        "id": "T011",
+        "expected_category": "Account",
+        "expected_priority": "High",
+        "predicted_category": "Account",
+        "predicted_priority": "High",
+        "correct": true
+      },
+      {
+        "id": "T012",
+        "expected_category": "Account",
+        "expected_priority": "Low",
+        "predicted_category": "Account",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T013",
+        "expected_category": "Account",
+        "expected_priority": "Medium",
+        "predicted_category": "Account",
+        "predicted_priority": "Medium",
+        "correct": true
+      },
+      {
+        "id": "T014",
+        "expected_category": "Account",
+        "expected_priority": "High",
+        "predicted_category": "Account",
+        "predicted_priority": "Medium",
+        "correct": false
+      },
+      {
+        "id": "T015",
+        "expected_category": "Account",
+        "expected_priority": "Low",
+        "predicted_category": "Account",
+        "predicted_priority": "Low",
+        "correct": true
+      }
+    ]
+  },
+  "v3": {
+    "correct": 14,
+    "total": 15,
+    "accuracy": 93.3,
+    "rows": [
+      {
+        "id": "T001",
+        "expected_category": "Billing",
+        "expected_priority": "High",
+        "predicted_category": "Billing",
+        "predicted_priority": "High",
+        "correct": true
+      },
+      {
+        "id": "T002",
+        "expected_category": "Billing",
+        "expected_priority": "High",
+        "predicted_category": "Billing",
+        "predicted_priority": "High",
+        "correct": true
+      },
+      {
+        "id": "T003",
+        "expected_category": "Billing",
+        "expected_priority": "Low",
+        "predicted_category": "Billing",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T004",
+        "expected_category": "Billing",
+        "expected_priority": "Medium",
+        "predicted_category": "Billing",
+        "predicted_priority": "Medium",
+        "correct": true
+      },
+      {
+        "id": "T005",
+        "expected_category": "Billing",
+        "expected_priority": "Low",
+        "predicted_category": "Billing",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T006",
+        "expected_category": "Technical",
+        "expected_priority": "High",
+        "predicted_category": "Technical",
+        "predicted_priority": "High",
+        "correct": true
+      },
+      {
+        "id": "T007",
+        "expected_category": "Technical",
+        "expected_priority": "Medium",
+        "predicted_category": "Technical",
+        "predicted_priority": "Medium",
+        "correct": true
+      },
+      {
+        "id": "T008",
+        "expected_category": "Technical",
+        "expected_priority": "Low",
+        "predicted_category": "Technical",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T009",
+        "expected_category": "Technical",
+        "expected_priority": "High",
+        "predicted_category": "Technical",
+        "predicted_priority": "High",
+        "correct": true
+      },
+      {
+        "id": "T010",
+        "expected_category": "Technical",
+        "expected_priority": "Medium",
+        "predicted_category": "Technical",
+        "predicted_priority": "Medium",
+        "correct": true
+      },
+      {
+        "id": "T011",
+        "expected_category": "Account",
+        "expected_priority": "High",
+        "predicted_category": "Account",
+        "predicted_priority": "High",
+        "correct": true
+      },
+      {
+        "id": "T012",
+        "expected_category": "Account",
+        "expected_priority": "Low",
+        "predicted_category": "Account",
+        "predicted_priority": "Low",
+        "correct": true
+      },
+      {
+        "id": "T013",
+        "expected_category": "Account",
+        "expected_priority": "Medium",
+        "predicted_category": "Account",
+        "predicted_priority": "Medium",
+        "correct": true
+      },
+      {
+        "id": "T014",
+        "expected_category": "Account",
+        "expected_priority": "High",
+        "predicted_category": "Account",
+        "predicted_priority": "Medium",
+        "correct": false
+      },
+      {
+        "id": "T015",
+        "expected_category": "Account",
+        "expected_priority": "Low",
+        "predicted_category": "Account",
+        "predicted_priority": "Low",
+        "correct": true
+      }
+    ]
+  }
+}

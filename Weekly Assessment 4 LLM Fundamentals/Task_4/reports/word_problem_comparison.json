@@ -1,0 +1,42 @@
+[
+  {
+    "problem": "A shop has 12 apples and sells 5. How many are left?",
+    "expected": 7,
+    "without_step_by_step": 7,
+    "with_step_by_step": 7,
+    "without_correct": true,
+    "with_correct": true
+  },
+  {
+    "problem": "There are 4 bags with 6 oranges each. How many oranges are there in all?",
+    "expected": 24,
+    "without_step_by_step": 24,
+    "with_step_by_step": 24,
+    "without_correct": true,
+    "with_correct": true
+  },
+  {
+    "problem": "Mia has 18 stickers and gives away 7. How many remain?",
+    "expected": 11,
+    "without_step_by_step": 11,
+    "with_step_by_step": 11,
+    "without_correct": true,
+    "with_correct": true
+  },
+  {
+    "problem": "Three teams have 8 players each. How many players altogether?",
+    "expected": 24,
+    "without_step_by_step": 24,
+    "with_step_by_step": 24,
+    "without_correct": true,
+    "with_correct": true
+  },
+  {
+    "problem": "A class has 20 pencils and buys 9 more. How many pencils now?",
+    "expected": 29,
+    "without_step_by_step": 29,
+    "with_step_by_step": 29,
+    "without_correct": true,
+    "with_correct": true
+  }
+]

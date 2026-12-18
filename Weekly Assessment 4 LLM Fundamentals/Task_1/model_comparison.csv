@@ -1,0 +1,5 @@
+Family,Owner,Open or closed weights,Context window (representative example),Strengths,Official source
+GPT,OpenAI,Closed,"Varies; GPT-4.1: 1,047,576 (deprecated)","Instruction following, tool calling, general-purpose tasks",https://developers.openai.com/api/docs/models/gpt-4.1
+Claude,Anthropic,Closed,Up to 1M for current Opus/Sonnet examples,"Long-context analysis, coding, reasoning, writing, tools",https://platform.claude.com/docs/en/models/overview
+Llama,Meta,Open weights; license terms apply,Llama 4 Scout: 10M advertised; 256K trained/post-trained,"Self-hosting, customization, fine-tuning, deployment control",https://ai.meta.com/blog/llama-4-multimodal-intelligence/
+Gemini,Google,Closed,Varies by model; consult current model catalog,"Multimodal understanding, long context, structured output, tools",https://ai.google.dev/gemini-api/docs

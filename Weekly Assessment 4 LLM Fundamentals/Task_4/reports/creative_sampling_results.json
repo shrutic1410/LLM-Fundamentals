@@ -1,0 +1,32 @@
+[
+  {
+    "prompt": "Write one original, friendly tagline for a reusable water bottle.",
+    "temperature": 0,
+    "top_p": 0.3,
+    "sample": "Refill today. Waste less tomorrow."
+  },
+  {
+    "prompt": "Write one original, friendly tagline for a reusable water bottle.",
+    "temperature": 0,
+    "top_p": 0.95,
+    "sample": "Refill today. Waste less tomorrow."
+  },
+  {
+    "prompt": "Write one original, friendly tagline for a reusable water bottle.",
+    "temperature": 0.7,
+    "top_p": 0.3,
+    "sample": "A better bottle for brighter tomorrows."
+  },
+  {
+    "prompt": "Write one original, friendly tagline for a reusable water bottle.",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "sample": "A better bottle for brighter tomorrows."
+  },
+  {
+    "prompt": "Write one original, friendly tagline for a reusable water bottle.",
+    "temperature": 1.2,
+    "top_p": 0.95,
+    "sample": "Carry a little less waste and a lot more good."
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "plain_text_invalid": 3,
+  "plain_text_total": 3,
+  "schema_mode_invalid": 0,
+  "schema_mode_total": 3,
+  "note": "Synthetic malformed/valid fixtures used to demonstrate parsing and schema validation."
+}
